@@ -23,7 +23,7 @@ int main(){
     x*=3; // compound assignment
     x/=2; // compound assignment
 
-    printf("%d", x);
+    printf("%d\n", x);
     
 
     return 0;
