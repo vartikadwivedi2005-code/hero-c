@@ -8,7 +8,7 @@ void checkWinner(int userChoice, int computerChoice);
 
 int main(){
 
-    // ROCK PAPER SCISSORS
+    // ROCK PAPER SCISSORS GAME
 
     srand(time(NULL));
 
