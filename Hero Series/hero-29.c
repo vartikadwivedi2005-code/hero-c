@@ -79,6 +79,7 @@ float withdraw(float balance){
         printf("Insufficient funds! Your balance is $%.2f\n", balance);
         return 0.0f;
     }
+    
     else{
         printf("Successfully withdraw $%.2f\n",amount);
         return amount;
