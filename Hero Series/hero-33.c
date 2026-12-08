@@ -1,0 +1,32 @@
+#include<stdio.h>
+
+int main(){
+
+    // Array of strings
+
+    char fruits[][10] = {"Apple", "Banana", "Coconut"};
+
+    int size = sizeof(fruits) / sizeof(fruits[0]);
+
+    fruits[0][0] = 'e';
+    fruits[0][4] = 'A';
+
+    fruits[1][0] = 'a';
+    fruits[1][5] = 'B';
+
+    fruits[2][0] = 't';
+    fruits[2][6] = 'C';
+
+    for(int i = 0;i < size; i++){
+        printf("%s\n", fruits[i]);
+    }
+
+    // char fruit[][10] = {
+    //     {'A','p','p','l','e','\0','\0','\0','\0'},
+    //     {'B','a','n','a','n','a','\0','\0','\0','\0'},
+    //     {'C','o','c','o','n','u','t','\0','\0','\0'}};
+
+
+
+    return 0;
+}
