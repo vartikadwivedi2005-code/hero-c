@@ -7,6 +7,7 @@ typedef struct {
 }Car;
 
 int main(){
+
     // array of structs = Array where each element contains a struct {}
     //                    Helps organize and groups together related data
 
@@ -19,7 +20,6 @@ int main(){
     for(int i = 0; i < number; i++){
         printf("%s %d $%d\n", cars[i].model, cars[i].year, cars[i].price);
     }
-
 
     return 0;
 }
