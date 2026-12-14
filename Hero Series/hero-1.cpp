@@ -44,9 +44,5 @@ int main(){
     std::cout << "Hello " << name << '\n';
     std::cout << "You are " << age << " years old.";
    
-    
-
-    
-
     return 0;
 }
