@@ -5,7 +5,7 @@
 
 int main(){
 
-    // DIGITAL CLOCK
+    // DIGITAL CLOCK PROGRAM
 
     time_t rawtime = 0;  // JAN 1 1970 (epoch) - reference point
     struct tm *pTime = NULL;
